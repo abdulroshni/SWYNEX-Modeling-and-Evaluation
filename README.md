@@ -1,14 +1,32 @@
-Successfully completed Task 3 – Modeling and Evaluation as part of my internship with @SWYNEX Technologies.
+SWYNEX – Modeling and Evaluation
 
-In this task, I developed a Linear Regression model to predict sales using Quantity and Unit Price.
+Overview
 
-Key learnings:
+This project focuses on building and evaluating a baseline Linear Regression model to predict sales amount using an e-commerce sales dataset.
 
-- Preparing training and testing data
-- Building and training a Linear Regression model
-- Evaluating model performance using MAE, MSE, and R² Score
-- Visualizing Actual vs Predicted Sales
+Objectives
 
-This task helped me gain practical experience in machine learning model development and evaluation.
+- Prepare training and testing data
+- Build a Linear Regression model
+- Predict sales amount
+- Evaluate model performance using suitable metrics
+- Visualize actual vs predicted sales
 
-#SWYNEX #Internship #MachineLearning #LinearRegression #DataScience
+Tools & Technologies
+
+- Python
+- Pandas, NumPy
+- Scikit-learn
+- Matplotlib
+
+Model Evaluation
+
+The model is evaluated using:
+
+- Mean Absolute Error (MAE)
+- Mean Squared Error (MSE)
+- R² Score
+
+Conclusion
+
+This task demonstrates the basic workflow of machine learning modeling, prediction, and evaluation.
